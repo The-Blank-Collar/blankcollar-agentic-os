@@ -10,7 +10,7 @@ jobs:
     name: Lint & validate
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - name: Validate docker-compose.yml
         run: docker compose -f docker-compose.yml config -q
@@ -45,7 +45,7 @@ jobs:
       run:
         working-directory: packages/gbrain
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
@@ -73,7 +73,7 @@ jobs:
       run:
         working-directory: apps/hermes
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
@@ -101,7 +101,7 @@ jobs:
       run:
         working-directory: apps/openclaw
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
@@ -129,7 +129,7 @@ jobs:
       run:
         working-directory: apps/langgraph
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
@@ -157,7 +157,7 @@ jobs:
       run:
         working-directory: apps/graphiti
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
@@ -185,7 +185,7 @@ jobs:
       run:
         working-directory: apps/email-ingest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-python@v5
         with:
@@ -213,7 +213,7 @@ jobs:
       run:
         working-directory: apps/paperclip
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: actions/setup-node@v4
         with:
@@ -237,7 +237,7 @@ jobs:
     name: Postgres init.sql smoke test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
       - name: Boot Postgres + run init.sql
         run: |
           docker run --rm -d --name pg \
